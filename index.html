@@ -1,0 +1,265 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Repère — A Refined Riverside Brasserie in Compiègne</title>
+  <style>
+    :root {
+      --background: #f7f3ee;
+      --surface: #ffffff;
+      --text: #2d2a28;
+      --muted: #6c6a66;
+      --accent: #9b5d2b;
+      --accent-dark: #7f5023;
+      --border: rgba(45, 42, 40, 0.12);
+      --radius: 1.25rem;
+      font-family: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, rgba(45, 42, 40, 0.35), rgba(45, 42, 40, 0.35)), url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      min-height: 62vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 5vw, 4.5rem);
+      margin: 0;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 1.5rem auto 0;
+      max-width: 42rem;
+      font-size: 1.1rem;
+      color: #f0ece8;
+    }
+
+    .container {
+      width: min(1100px, 92vw);
+      margin: 0 auto;
+      padding: 3rem 0 4rem;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.06);
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-card h2 {
+      margin: 0 0 1rem;
+      font-size: 2.2rem;
+      letter-spacing: 0.01em;
+    }
+
+    .section-card p {
+      margin: 1rem 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .section-card strong {
+      color: var(--text);
+    }
+
+    .features ul {
+      list-style: none;
+      padding: 0;
+      margin: 1.5rem 0 0;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .features li {
+      position: relative;
+      padding-left: 1.75rem;
+      font-weight: 500;
+    }
+
+    .features li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      top: 0.08rem;
+      color: var(--accent);
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.75rem;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 11rem;
+      padding: 1rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 700;
+      background: var(--accent);
+      color: #fff;
+      transition: background 0.25s ease, transform 0.25s ease;
+      box-shadow: 0 12px 30px rgba(155, 93, 43, 0.2);
+    }
+
+    .button:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .grid-3 {
+      grid-template-columns: 1fr;
+    }
+
+    .card {
+      background: #fbf6f1;
+      border: 1px solid rgba(155, 93, 43, 0.12);
+      border-radius: 1rem;
+      padding: 1.75rem;
+    }
+
+    .card h3 {
+      margin: 0 0 0.75rem;
+      font-size: 1.25rem;
+      letter-spacing: 0.01em;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0 1rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (min-width: 720px) {
+      .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        padding: 3rem 1rem;
+      }
+
+      .section-card {
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <h1>Le Repère</h1>
+      <p>An exquisite riverside brasserie in the heart of Compiègne, where refined French dining meets gracious hospitality.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card" id="about">
+      <h2>A refined destination for connoisseurs of French cuisine</h2>
+      <p><strong>Le Repère</strong> presents a distinguished culinary experience along Compiègne’s picturesque riverbank. Every aspect of our restaurant is designed to evoke an atmosphere of warmth, elegance, and genuine French charm.</p>
+      <p>With an emphasis on exceptional service and thoughtfully curated dishes, our brasserie invites guests to indulge in memorable moments—whether they seek an intimate dinner, a refined takeaway, or a graceful delivery to enjoy at home.</p>
+      <p>Our kitchen is dedicated to the artistry of classic recipes enhanced by the finest seasonal ingredients. From the tender <em>Brochettes de Bœuf</em> to the celebrated <em>Royal Couscous</em>, each plate is prepared with precision and passion for discerning diners.</p>
+      <p>Explore our full menu, reserve a table, or order online for delivery—<strong>Le Repère</strong> awaits to provide an elegant dining experience you will cherish and return to time after time.</p>
+    </section>
+
+    <section class="section-card features" id="why">
+      <h2>Why Le Repère stands apart</h2>
+      <ul>
+        <li><strong>Unmatched value:</strong> Enjoy premium French dining at a refined price point of €20–30 per person, making our brasserie a splendid choice for both special occasions and everyday indulgence.</li>
+        <li><strong>Riverside allure:</strong> Savour your meal against the enchanting backdrop of the river, where gentle breezes and a serene setting enhance every course.</li>
+        <li><strong>Impeccable service:</strong> Our attentive team attends to every detail with warmth and professionalism, ensuring each visit is seamless, welcoming, and memorable.</li>
+      </ul>
+      <div class="cta">
+        <a class="button" href="#menu">Discover the Menu</a>
+        <a class="button" href="#reserve">Reserve a Table</a>
+        <a class="button" href="#order">Order Delivery</a>
+      </div>
+    </section>
+
+    <section class="section-card" id="menu">
+      <h2>Signature dishes to savor</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Brochettes de Bœuf</h3>
+          <p>Succulent beef skewers seasoned with aromatic herbs, grilled to perfection and accompanied by seasonal market vegetables.</p>
+        </article>
+        <article class="card">
+          <h3>Royal Couscous</h3>
+          <p>Our celebrated couscous combines tender meats, richly spiced broth, and vibrant vegetables for a truly noble dining experience.</p>
+        </article>
+        <article class="card">
+          <h3>Seasonal culinary creations</h3>
+          <p>Explore a rotating selection of elegant dishes crafted from the freshest local ingredients, inspired by the traditions of French gastronomy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-card" id="reserve">
+      <h2>Reserve your table</h2>
+      <p>Whether you desire an intimate evening, a celebratory dinner, or a relaxed family gathering, our team will prepare an exquisite setting for your arrival. Reserve in advance to ensure an exceptional riverside experience.</p>
+    </section>
+
+    <section class="section-card" id="order">
+      <h2>Order for takeaway or delivery</h2>
+      <p>For those who prefer to enjoy our cuisine from the comfort of home, <strong>Le Repère</strong> offers convenient takeaway and delivery services, delivered with the same attention to quality and presentation.</p>
+    </section>
+
+    <section class="section-card" id="contact">
+      <h2>Connect with us</h2>
+      <p>We welcome guests to savour the finest moments at <strong>Le Repère</strong>. For reservations, menu inquiries, or private dining arrangements, please contact our reception directly.</p>
+      <p><strong>Address:</strong> Riverside, Compiègne, France</p>
+      <p><strong>Price range:</strong> €20–30 per person</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Le Repère — an elegant brasserie offering authentic French cuisine, gracious service, and riverside charm in Compiègne.</p>
+  </footer>
+</body>
+</html>
